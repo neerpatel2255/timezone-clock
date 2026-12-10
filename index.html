@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>timezone-clock</title>
+  </head>
+  <body>
+    <div id="app">
+      <h2>Current Time</h2>
+      <h1 id="time">00:00:00</h1>
+      <p id="date"></p>
+      <p id="timezone">Local Timezone</p>
+      <button id="change-timezone" data-micromodal-trigger="timezone-modal">
+        Change Timezone
+      </button>
+    </div>
+
+    <div class="modal" id="timezone-modal" aria-hidden="true">
+      <div class="modal-overlay" data-micromodal-close>
+        <div
+          class="modal-container"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-title"
+        >
+          <h2 id="modal-title">Select Timezone</h2>
+
+          <p>Choose your preferred timezone.</p>
+
+          <label for="timezone-select">Choose Timezone:</label>
+
+          <select id="timezone-select">
+            <option value="">Select Timezone</option>
+          </select>
+
+          <button data-micromodal-close>Close</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
